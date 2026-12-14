@@ -79,3 +79,12 @@ section {
   }
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+section[id],
+#home {
+  scroll-margin-top: 0;
+}

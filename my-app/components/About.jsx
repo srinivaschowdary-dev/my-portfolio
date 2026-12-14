@@ -162,7 +162,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-[#14161B] px-6 py-28 md:px-12 lg:py-36"
+      className="relative overflow-hidden bg-[#14161B] px-6 pt-20 pb-28 md:px-12 lg:pt-24 lg:pb-36"
     >
       {/* Background atmosphere */}
       <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#8AB4F8]/[0.06] blur-[120px]" />
