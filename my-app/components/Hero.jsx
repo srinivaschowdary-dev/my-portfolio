@@ -463,7 +463,7 @@ export default function Hero() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="absolute -right-7 top-16 z-20 hidden rounded-xl border border-white/10 bg-[#191C23]/90 px-4 py-3 shadow-xl backdrop-blur-xl sm:block"
+            className="absolute -right-7 top-5 z-20 hidden rounded-xl border border-white/10 bg-[#191C23]/90 px-4 py-3 shadow-xl backdrop-blur-xl sm:block"
           >
             <div className="flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#8AB4F8] shadow-[0_0_10px_#8AB4F8]" />
